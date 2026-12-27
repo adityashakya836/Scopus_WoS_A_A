@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+authors:
+- family-names: "Anoop Kumar"
+  given-names: "Tiwari"
+- family-names: "Aditya"
+  given-names: "Shakya"
+title: "Scopus and Web of Science (WoS) Research Dataset for Bibliometric and Comparative Analysis"
+version: v1.0.0
+doi: 10.5281/zenodo.25680457
+date-released: 2026-12-27
+url: "https://github.com/adityashakya836/Scopus_WoS_A_A"
